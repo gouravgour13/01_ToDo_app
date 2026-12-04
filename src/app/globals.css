@@ -10,7 +10,6 @@
   --danger-bg: #fff1f1;
   --warning-bg: #fff8e6;
   --warning-border: #f0c36d;
-  --success: #1b8f5a;
   --radius: 12px;
   --shadow: 0 6px 20px rgba(27, 34, 50, 0.06);
 }
@@ -31,10 +30,6 @@ body {
   max-width: 720px;
   margin: 0 auto;
   padding: 2rem 1rem 4rem;
-}
-
-.hidden {
-  display: none !important;
 }
 
 .app-header {
@@ -146,12 +141,17 @@ input:focus {
   transition: background 0.15s ease, opacity 0.15s ease;
 }
 
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
 .btn-primary {
   background: var(--primary);
   color: #fff;
 }
 
-.btn-primary:hover {
+.btn-primary:hover:not(:disabled) {
   background: var(--primary-hover);
 }
 
@@ -160,7 +160,7 @@ input:focus {
   color: var(--text);
 }
 
-.btn-secondary:hover {
+.btn-secondary:hover:not(:disabled) {
   background: #dce2f0;
 }
 
@@ -171,7 +171,7 @@ input:focus {
   border: 1px solid var(--border);
 }
 
-.btn-google:hover {
+.btn-google:hover:not(:disabled) {
   background: #f8faff;
 }
 

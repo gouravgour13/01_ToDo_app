@@ -1,17 +1,19 @@
 {
   "name": "01-todo-app",
   "version": "1.0.0",
-  "description": "Simple Node.js + Express Todo app with deadlines, Firebase Auth (Google & Email/Password), and Cloud Firestore",
-  "main": "src/server.js",
+  "description": "Next.js (App Router) Todo app with deadlines, Firebase Auth (Google & Email/Password), and Cloud Firestore",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "node --watch src/server.js",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
     "test": "node --test tests/*.test.js"
   },
   "dependencies": {
-    "dotenv": "^16.4.5",
-    "express": "^4.19.2",
-    "firebase-admin": "^12.1.0"
+    "firebase": "^10.14.1",
+    "firebase-admin": "^12.1.0",
+    "next": "^14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   },
   "engines": {
     "node": ">=18.0.0"
